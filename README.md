@@ -25,6 +25,12 @@ The game supports two players communicating through a central server, with game 
 - Rematch System: Both players must accept before a new match starts.
 - Persistent Scoreboard: Game scores are saved in a text file.
 
+  📸 Screenshots
+
+Multiplayer Game Interface
+
+Both players successfully connected to the Battleship server. Each player can view their own board and the opponent's board.
+
  🛠️ Technologies Used
 
 |       Technology       |            Purpose                   |
