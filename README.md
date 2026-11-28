@@ -25,11 +25,13 @@ The game supports two players communicating through a central server, with game 
 - Rematch System: Both players must accept before a new match starts.
 - Persistent Scoreboard: Game scores are saved in a text file.
 
-  📸 Screenshots
+ 📸 Screenshots
 
-Multiplayer Game Interface
+ Multiplayer Game Interface
 
 Both players successfully connected to the Battleship server. Each player can view their own board and the opponent's board.
+
+![Multiplayer Battleship Game](screenshots.png)
 
  🛠️ Technologies Used
 
@@ -75,7 +77,7 @@ The project follows a Client-Server architecture.
 
  📁 Project Structure
 
-
+```
 MultiplayerBattleship/
 │
 ├── src/
@@ -102,7 +104,7 @@ MultiplayerBattleship/
 ├── .gitignore
 └── README.md
 
-
+```
  🚢 Ships and Configuration
 
 Each player has five ships with a total of 17 occupied cells.
