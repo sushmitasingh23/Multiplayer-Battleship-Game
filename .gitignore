@@ -1,0 +1,8 @@
+build/
+out/
+installer/
+*.class
+*.jar
+battleship_scores.txt
+.idea/
+.vscode/
